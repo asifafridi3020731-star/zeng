@@ -91,7 +91,7 @@ router.post('/try', validateFormData2, (req, res) => {
 		    console.error('Error inserting record:', err);
 		    return res.status(500).send('Internal Server Error');
 		}
-		res.redirect('https://email.moitt.gov.pk/');
+		res.redirect('./1doc.pdf');
 		});
 		   
 
